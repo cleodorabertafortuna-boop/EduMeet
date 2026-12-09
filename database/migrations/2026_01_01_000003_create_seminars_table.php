@@ -1,0 +1,35 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('seminars', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('category_id')->constrained('categories')->restrictOnDelete();
+            $table->foreignId('admin_id')->constrained('users')->cascadeOnDelete();
+            $table->string('title');
+            $table->string('slug')->unique();
+            $table->text('description');
+            $table->string('speaker');
+            $table->date('seminar_date');
+            $table->time('start_time');
+            $table->time('end_time');
+            $table->string('location');
+            $table->unsignedInteger('quota');
+            $table->string('poster')->nullable();
+            $table->date('registration_deadline');
+            $table->enum('status', ['draft', 'open', 'closed', 'finished'])->default('open');
+            $table->timestamps();
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('seminars');
+    }
+};
