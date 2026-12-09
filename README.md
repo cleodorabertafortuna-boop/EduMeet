@@ -6,7 +6,7 @@ EduMeet (Seminar Management System) merupakan aplikasi berbasis web yang dibuat 
 
 Aplikasi dikembangkan menggunakan Laravel, MySQL, Blade, HTML, CSS, dan JavaScript. Struktur halaman disusun dengan elemen HTML semantik, formulir dibuat dengan label dan pesan validasi yang jelas, dan tata letak dibuat responsif agar nyaman dipakai di layar laptop maupun HP.
 
-> **Video demo:** [tempel link video di sini]
+
 
 ## 2. Teknologi yang Digunakan
 
@@ -282,81 +282,80 @@ Saya memasang, menjalankan, dan menguji hasilnya, mengatasi kendala yang muncul,
 
 ### A. Tampilan Aplikasi
 
-![Landing page](docs/01-landing.png)
-
+<img width="1916" height="975" alt="image" src="https://github.com/user-attachments/assets/7500d060-9398-46bc-89a6-338c854f5806" />
 *Gambar 1. Landing page dengan navigasi, hero, dan seminar terdekat.*
 
-![Katalog seminar](docs/02-katalog.png)
 
+<img width="1917" height="970" alt="image" src="https://github.com/user-attachments/assets/01f07186-1b49-40e8-90af-724ae6a1d540" />
 *Gambar 2. Katalog seminar dengan pencarian judul dan filter kategori.*
 
-![Dashboard admin](docs/03-admin-dashboard.png)
 
+<img width="1917" height="971" alt="image" src="https://github.com/user-attachments/assets/777661f5-46d9-4943-9000-cceaaae78ef5" />
 *Gambar 3. Dashboard admin dengan sidebar, header, dan statistik.*
 
-![Verifikasi pendaftaran](docs/04-admin-verifikasi.png)
 
+<img width="1912" height="968" alt="image" src="https://github.com/user-attachments/assets/3d7c79cd-61d6-4563-aade-e54a22ceab43" />
 *Gambar 4. Halaman verifikasi pendaftaran yang menyajikan data dalam tabel.*
 
-![Status pendaftaran peserta](docs/05-peserta-status.png)
 
+<img width="1906" height="972" alt="image" src="https://github.com/user-attachments/assets/9d2b8236-fa04-4f19-98f4-12c00c761cd5" />
 *Gambar 5. Halaman status pendaftaran milik peserta.*
 
 ### B. Bukti Struktur Halaman
 
-![DevTools Elements](docs/s-01-elements.png)
+<img width="1905" height="981" alt="image" src="https://github.com/user-attachments/assets/1b0c6c00-d26d-41ee-966c-f6d88e0deb77" />
+<img width="1917" height="916" alt="image" src="https://github.com/user-attachments/assets/476d4fc6-fc6a-49d0-b6fb-f6eef3b5febf" />
+<img width="1916" height="902" alt="image" src="https://github.com/user-attachments/assets/329fa8d0-6cf1-43c2-86c9-0d54de4f7f35" />
+<img width="1915" height="237" alt="image" src="https://github.com/user-attachments/assets/f1d9bdf5-96a7-4a86-9a0d-b0fa6a439c9a" />
 
 *Gambar 6. Panel Elements memperlihatkan elemen nav, main, dan footer.*
 
-![Struktur heading](docs/s-02-heading.png)
 
+
+<img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/c91cba91-be73-4dbc-9e8f-6cca84c5311f" />
 *Gambar 7. Urutan heading h1, h2, h3 pada halaman utama.*
 
 ### C. Bukti Formulir
 
-![Klik label memfokuskan field](docs/f-01-label-fokus.png)
+<img width="1901" height="961" alt="image" src="https://github.com/user-attachments/assets/c3aec92b-6a1f-49ba-8016-ec29fa086776" />
+*Gambar 8. Form Login*
 
-*Gambar 8. Mengklik label "Email" memindahkan fokus ke kolom email.*
 
-![Form dikirim kosong](docs/f-02-form-kosong.png)
+<img width="1917" height="976" alt="image" src="https://github.com/user-attachments/assets/1b638ce6-2243-45af-bd18-8d5469505c08" />
+*Gambar 9. Pendaftaran Seminar Peserta.*
 
-*Gambar 9. Pesan "wajib diisi" muncul pada field yang kosong.*
 
-![Email sudah terdaftar](docs/f-03-email-duplikat.png)
-
-*Gambar 10. Pesan "email sudah digunakan" saat memakai email yang sudah terdaftar.*
-
-![Kata sandi lemah](docs/f-04-sandi-lemah.png)
-
-*Gambar 11. Pesan kesalahan untuk kata sandi yang kurang dari 8 karakter atau tanpa angka.*
+<img width="1907" height="975" alt="image" src="https://github.com/user-attachments/assets/45adbf55-de35-4eb4-a87a-e26e959ddb62" />
+*Gambar 10. Form tambah seminar.*
 
 ### D. Bukti Tata Letak Responsif
 
 | Laptop (1366 px) | HP (375 px) |
 |---|---|
-| ![Katalog 3 kolom](docs/r-01-desktop-1366.png) | ![Katalog 1 kolom](docs/r-02-mobile-375.png) |
+| <img width="1218" height="916" alt="image" src="https://github.com/user-attachments/assets/aab359ab-5aba-4296-b5a8-0052e921c7f0" />|<img width="1220" height="911" alt="image" src="https://github.com/user-attachments/assets/5acd56a0-63eb-40ec-be62-42b7bce43729" />
+|
 
 *Gambar 12 dan 13. Katalog seminar: tiga kolom di 1366 px dan satu kolom di 375 px (lebar terlihat di bar DevTools).*
 
 | Sidebar tertutup (HP) | Sidebar terbuka (HP) |
 |---|---|
-| ![Dashboard HP tertutup](docs/r-03-sidebar-tertutup.png) | ![Dashboard HP terbuka](docs/r-04-sidebar-terbuka.png) |
+| <img width="1225" height="978" alt="image" src="https://github.com/user-attachments/assets/77fe996e-f3e0-4551-b696-a94d83701261" />| <img width="1221" height="977" alt="image" src="https://github.com/user-attachments/assets/19dda51c-318c-4b68-9539-afdddd2dccbd" />|
 
 *Gambar 14 dan 15. Dashboard di 375 px: sidebar tersembunyi, lalu terbuka lewat tombol hamburger.*
 
-### E. Database, Keamanan, dan Riwayat
+### E. Database dan Keamanan
 
-![Tabel database](docs/db-01-tabel.png)
+<img width="427" height="187" alt="image" src="https://github.com/user-attachments/assets/018cf856-fbb8-43b9-8873-fb7df666ca47" />
 
 *Gambar 16. Lima tabel pada database `edumeet_db`.*
 
-![Akses ditolak](docs/06-akses-ditolak.png)
+
+
+<img width="1917" height="970" alt="image" src="https://github.com/user-attachments/assets/1d1eb01a-dc1e-4b31-b723-a7f60cd01d7c" />
 
 *Gambar 17. Peserta yang membuka halaman admin mendapat 403.*
 
-![Riwayat commit](docs/07-riwayat-commit.png)
 
-*Gambar 18. Riwayat commit repositori.*
 
 ## 11. Kesimpulan
 
