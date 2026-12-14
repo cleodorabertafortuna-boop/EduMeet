@@ -404,5 +404,5 @@ Buka <http://127.0.0.1:8000>. Jika muncul error "require PHP >= 8.3", pastikan t
 
 | Role | Email | Password |
 |---|---|---|
-| Admin | `admin@edumeet.test` | `Admin@EduMeet2026` |
+| Admin | `admin@edumeet.test` | `Admin12345` |
 | Peserta | `peserta@edumeet.test` | `Peserta@2026` |
